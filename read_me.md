@@ -1,6 +1,6 @@
 # `course-offering-slice`
 
-Single bounded course offering slice in plain Java 17 (in-memory, no Spring, no database) supporting `enroll(String)`, `drop(String)`, and FIFO waitlist promotion with `WaitlistPromotionPolicy.SKIP_AND_REMOVE` (default) or `WaitlistPromotionPolicy.SKIP_AND_RETAIN`.
+Single bounded course offering slice in plain Java (in-memory, no Spring, no database) supporting `enroll(String)`, `drop(String)`, and FIFO waitlist promotion with `WaitlistPromotionPolicy.SKIP_AND_REMOVE` (default) or `WaitlistPromotionPolicy.SKIP_AND_RETAIN`.
 
 > No starter repository or `Course-Registration-Rubric-Score.md` was provided, so this project uses the standalone in-memory Maven fallback.
 
