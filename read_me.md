@@ -6,7 +6,7 @@ Single bounded course offering slice in plain Java (in-memory, no Spring, no dat
 
 ## Prerequisites
 
-- **JDK 17+** (`maven.compiler.release` is `17`)
+- **JDK 21+** (`maven.compiler.release` is `21`)
 - **Maven 3.x** (fetches `junit-jupiter` `5.10.2` and plugins on first run if not cached)
 
 ## Build & Test
